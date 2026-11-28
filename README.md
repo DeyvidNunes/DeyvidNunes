@@ -62,3 +62,22 @@ Atualmente, aprofundando meus conhecimentos em arquitetura de software, LLMs e R
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker_(noções)-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+## GitHub Contributions
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/DeyvidNunes/DeyvidNunes/output/github-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/DeyvidNunes/DeyvidNunes/output/github-snake.svg"
+    />
+    <img
+      alt="GitHub contribution snake animation"
+      src="https://raw.githubusercontent.com/DeyvidNunes/DeyvidNunes/output/github-snake.svg"
+    />
+  </picture>
+</p>
