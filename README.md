@@ -19,6 +19,21 @@ Desenvolvo APIs com foco em regras de negócio consistentes, segurança e confia
 
 Atualmente, aprofundando meus conhecimentos em arquitetura de software, LLMs e RAG.
 
+## Projeto em destaque
+
+### Lume · E-commerce Fullstack (2026)
+
+[**Ver demo**](https://ecommerce-seven-wine.vercel.app) · [**Código**](https://github.com/DeyvidNunes/Lume_E-commerce-Fullstack)
+
+Loja virtual com catálogo, checkout e painel administrativo, em que preço, pagamento e estoque precisam continuar corretos mesmo quando algo foge do fluxo ideal.
+
+- **Preço confiável:** o valor não pode depender do que chega do navegador. O backend calcula tudo em centavos e grava um snapshot dos produtos em cada pedido, preservando o valor da compra.
+- **Webhooks repetidos:** a Stripe pode enviar o mesmo evento mais de uma vez. Com validação de assinatura, processamento idempotente e transações, o pedido é pago uma única vez, sem duplicar baixa de estoque nem e-mail.
+- **Falhas fora do pagamento:** um erro no envio de e-mail não deve desfazer uma compra. A confirmação (Resend) só é disparada após o commit da transação.
+
+**Stack:** NestJS · TypeScript · PostgreSQL · TypeORM · Next.js · Stripe · Clerk · Resend · Swagger · Jest
+
+---
 
 ## Tecnologias
 
