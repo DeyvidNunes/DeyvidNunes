@@ -25,13 +25,19 @@ Atualmente, aprofundando meus conhecimentos em arquitetura de software, LLMs e R
 
 [**Ver demo**](https://ecommerce-seven-wine.vercel.app) · [**Código**](https://github.com/DeyvidNunes/Lume_E-commerce-Fullstack)
 
+[![Página inicial da loja Lume](assets/lume-home.png)](https://ecommerce-seven-wine.vercel.app)
+
 Loja virtual com catálogo, checkout e painel administrativo, em que preço, pagamento e estoque precisam continuar corretos mesmo quando algo foge do fluxo ideal.
 
-- **Preço confiável:** o valor não pode depender do que chega do navegador. O backend calcula tudo em centavos e grava um snapshot dos produtos em cada pedido, preservando o valor da compra.
-- **Webhooks repetidos:** a Stripe pode enviar o mesmo evento mais de uma vez. Com validação de assinatura, processamento idempotente e transações, o pedido é pago uma única vez, sem duplicar baixa de estoque nem e-mail.
-- **Falhas fora do pagamento:** um erro no envio de e-mail não deve desfazer uma compra. A confirmação (Resend) só é disparada após o commit da transação.
+- **Preço confiável:** o valor não pode depender do que chega do navegador. O backend calcula tudo em centavos e grava um snapshot dos produtos em cada pedido.
+- **Webhooks repetidos:** a Stripe pode reenviar um evento. Assinatura validada, processamento idempotente e transações evitam baixa de estoque ou e-mail duplicados.
+- **Falhas de notificação:** o e-mail de confirmação (Resend) só sai após o commit, então um erro no envio não desfaz a compra.
+- **Acesso e abuso:** autenticação com Clerk/JWT, perfis de cliente e admin, rate limiting de 100 requisições por minuto no geral e 5 no checkout, e validação de uploads pelo conteúdo do arquivo.
+- **Leituras repetidas:** o catálogo tem cache de 60 segundos, para não consultar o banco a cada visita.
 
-**Stack:** NestJS · TypeScript · PostgreSQL · TypeORM · Next.js · Stripe · Clerk · Resend · Swagger · Jest
+**Em produção:** API no Render, frontend na Vercel e banco no Supabase · 19 endpoints documentados em Swagger · testes em Jest para carrinho, checkout e webhook · 7 cenários ponta a ponta com pagamentos em modo de teste
+
+**Stack:** NestJS · TypeScript · PostgreSQL · TypeORM · Next.js · Stripe · Clerk · Resend
 
 ---
 
