@@ -1,7 +1,7 @@
 <h1 align="center">Deyvid Nunes</h1>
 
 <p align="center">
-  Desenvolvedor Backend · Java e TypeScript<br>
+  Desenvolvedor Backend · Python e TypeScript<br>
   Bacharelado em Ciência da Computação · UFAPE<br>
   Garanhuns, PE
 </p>
@@ -15,9 +15,9 @@
 
 ## Sobre
 
-Desenvolvo APIs com foco em regras de negócio consistentes, segurança e confiabilidade em produção. Trabalho com **Java/Spring Boot** e **TypeScript/NestJS** no backend, e uso **React** e **Next.js** para entregar soluções de ponta a ponta.
+Desenvolvo APIs com foco em regras de negócio consistentes, segurança e confiabilidade em produção. Trabalho com **Python** e **TypeScript/NestJS** no backend, e uso **React** e **Next.js** para entregar soluções de ponta a ponta.
 
-Atualmente, aprofundando meus conhecimentos em arquitetura de software, LLMs e RAG.
+Atualmente, aprofundo meus conhecimentos em arquitetura de software, LLMs e RAG.
 
 ## Projeto em destaque
 
@@ -45,6 +45,7 @@ Loja virtual com catálogo, checkout e painel administrativo, em que preço, pag
 
 **Linguagens**
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -72,6 +73,7 @@ Loja virtual com catálogo, checkout e painel administrativo, em que preço, pag
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Fetch API](https://img.shields.io/badge/Fetch_API-005A9C?style=flat-square)
 
 **Deploy e ferramentas**
 
